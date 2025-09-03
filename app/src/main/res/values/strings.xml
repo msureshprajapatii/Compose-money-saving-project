@@ -1,0 +1,129 @@
+<resources>
+    <string name="app_name">Hansvahini bachat mandal</string>
+
+    <!-- Login Screen -->
+    <string name="user_id">User ID</string>
+    <string name="password">Password</string>
+    <string name="user_id_placeholder">e.g suresh001</string>
+    <string name="user_password_placeholder">••••••••</string>
+    <string name="login">Login</string>
+    <string name="welcome_back">Welcome Back 👋</string>
+    <string name="login_to_your_account">Log in to your account</string>
+    <string name="empty_credentials_error">User ID and Password must not be empty</string>
+    <string name="invalid_credentials_error">Invalid credentials</string>
+    <string name="language_type">English</string>
+
+    <!-- Menu Screen -->
+    <string name="home">Home</string>
+    <string name="loan">Loan</string>
+    <string name="profile">Profile</string>
+    <string name="settings">Settings</string>
+    <string name="about_us">About Us</string>
+    <string name="summary">Summary</string>
+    <string name="logout">Logout</string>
+
+    <!-- Home screen -->
+    <string name="total_fund">Mandal Capital</string>
+    <string name="total_interest">Interest from Loans</string>
+    <string name="total_corpus">Total Fund</string>
+    <string name="total_installment_paid">My Paid Instalments</string>
+    <string name="total_interest_paid">Interest Paid</string>
+    <string name="total_deposit">Total Deposited</string>
+    <string name="my_total_saving">My Total Saving</string>
+    <string name="total_saving_hint">(Total Fund / Member Count (63))</string>
+    <string name="upcoming_emi_details">Upcoming EMI Details</string>
+    <string name="regular_emi">Regular EMI</string>
+    <string name="loan_emi">Loan EMI</string>
+    <string name="monthly_interest">Monthly Interest</string>
+    <string name="total_emi">Total EMI</string>
+    <string name="pay_now">Pay Now</string>
+
+    <!-- Profile screen -->
+    <string name="profile_image">Profile Image</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="update_name_email">Update name and email</string>
+    <string name="change_password">Change Password</string>
+    <string name="update_login_security">Update login security</string>
+    <string name="manage_preferences">Manage preferences</string>
+    <string name="logout_subtitle">Sign out from your account</string>
+
+
+
+    <!-- Setting screen -->
+    <string name="language">Language</string>
+    <string name="theme">Theme</string>
+    <string name="light">Light</string>
+    <string name="dark">Dark</string>
+
+
+    <!-- Members screen -->
+    <string name="members">Members</string>
+
+    <!--Members List-->
+    <string name="virambhai001">Prajapati Virambhai Shankarbhai</string>
+    <string name="mahesh002">Prajapati Maheshbhai Virambhai</string>
+    <string name="jiyansh003">Prajapati Jiyansh Maheshbhai</string>
+    <string name="vijay004">Prajapati Vijaybhai Virambhai</string>
+    <string name="aarati005">Prajapati Aartiben Vijaybhai</string>
+    <string name="shivanshi006">Prajapati Shivanshi Vijaybhai</string>
+    <string name="vipul007">Prajapati Vipulbhai Virambhai</string>
+    <string name="priyanka008">Prajapati Priyankaben Vipulbhai</string>
+    <string name="aarav009">Prajapati Aarav Vipulbhai</string>
+    <string name="vishnubhai010">Prajapati Vishnubhai Prahladbhai</string>
+    <string name="rekha011">Prajapati Rekhaben Vishnubhai</string>
+    <string name="nilesh012">Prajapati Nilesh Vishnubhai</string>
+    <string name="kadvabhai013">Prajapati Kadvabhai Shivabhai</string>
+    <string name="jalpesh014">Prajapati Jalpesh Kadvabhai</string>
+    <string name="riddhi015">Prajapati Riddhiben Kadvabhai</string>
+    <string name="mitesh016">Prajapati Mitesh Kadvabhai</string>
+    <string name="prabhat017">Prajapati Prabhatbhai Hargovindbhai</string>
+    <string name="jigar018">Prajapati Jigar Prabhatbhai</string>
+    <string name="anita019">Prajapati Anitaben Prabhatbhai</string>
+    <string name="jamnaben020">Prajapati Jamnaben Hargovindbhai</string>
+    <string name="baldev021">Prajapati Baldevbhai Hargovindbhai</string>
+    <string name="manju022">Prajapati Manjulaben Baldevbhai</string>
+    <string name="piyush023">Prajapati Piyush Baldevbhai</string>
+    <string name="nikita024">Prajapati Nikitaben Baldevbhai</string>
+    <string name="vanabhai025">Prajapati Vanabhai Karshanbhai</string>
+    <string name="sharda026">Prajapati Shardaben Vanabhai</string>
+    <string name="raju027">Prajapati Rajubhai Vanabhai</string>
+    <string name="bharat028">Prajapati Bharatbhai Vanabhai</string>
+    <string name="kuldeep029">Prajapati Kuldeep Bharatbhai</string>
+    <string name="siddhi030">Prajapati Siddhiben Bharatbhai</string>
+    <string name="manshi031">Prajapati Manshiben Bharatbhai</string>
+    <string name="valjibhai032">Prajapati Valjibhai Karshanbhai</string>
+    <string name="vijay033">Prajapati Vijay Valjibhai</string>
+    <string name="prinsa034">Prajapati Prinsaben Vijaybhai</string>
+    <string name="gandabhai035">Prajapati Gandabhai Punjabhai</string>
+    <string name="gauriben036">Prajapati Gauriben Gandabhai</string>
+    <string name="jitendra037">Prajapati Jitendrabhai Gandabhai</string>
+    <string name="suresh038">Prajapati Sureshbhai </string>
+    <string name="ranjeet039">Prajapati Ranjeetbhai Maphabhai</string>
+    <string name="krupa040">Prajapati Krupa Ranjeetbhai</string>
+    <string name="darshil041">Prajapati Darshil Ranjeetbhai</string>
+    <string name="jamnaben042">Prajapati Jamnaben Maphabhai</string>
+    <string name="haresh043">Prajapati Hareshbhai Maphabhai</string>
+    <string name="riyansh044">Prajapati Riyansh Hareshbhai</string>
+    <string name="baldev045">Prajapati Baldevbhai Punabhai</string>
+    <string name="pravin046">Prajapati Pravinbhai Baldevbhai</string>
+    <string name="daksh047">Prajapati Daksh Pravinbhai</string>
+    <string name="mahi048">Prajapati Mahiben Pravinbhai</string>
+    <string name="bharat049">Prajapati Bharatbhai Baldevbhai</string>
+    <string name="aashish050">Prajapati Aashish Bharatbhai</string>
+    <string name="jinal051">Prajapati Jinal Bharatbhai</string>
+    <string name="babu052">Prajapati Babubhai Punabhai</string>
+    <string name="mehul053">Prajapati Mehulkumar Babubhai</string>
+    <string name="aaryan054">Prajapati Aaryan Babubhai</string>
+    <string name="keshabhai055">Prajapati Keshabhai Lumbabhai</string>
+    <string name="nilesh056">Prajapati Nilesh Keshabhai</string>
+    <string name="jayesh057">Prajapati Jayesh Keshabhai</string>
+    <string name="somabhai058">Prajapati Somabhai Lumbabhai</string>
+    <string name="anvika059">Prajapati Anvika Vijaybhai</string>
+    <string name="vijay060">Prajapati Vijaybhai Chunabhai</string>
+    <string name="jagruti061">Prajapati Jagrutiben Vijaybhai</string>
+    <string name="raju062">Prajapati Rajubhai Chunabhai</string>
+    <string name="gomtiben063">Prajapati Gomitiben Chunabhai</string>
+
+
+
+</resources>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">હંસવાહિની બચત મંડળ</string>
+
+    <!-- Login screen -->
+    <string name="user_id">યુઝર આઈડી</string>
+    <string name="password">પાસવર્ડ</string>
+    <string name="user_id_placeholder">ઉ. દા suresh001</string>
+    <string name="user_password_placeholder">••••••••</string>
+    <string name="login">લૉગિન</string>
+    <string name="welcome_back">ફરી સ્વાગત છે 👋</string>
+    <string name="login_to_your_account">તમારા ખાતામાં લોગ ઇન કરો</string>
+    <string name="empty_credentials_error">યુઝર આઈડી અને પાસવર્ડ ખાલી ન હોવા જોઈએ.</string>
+    <string name="invalid_credentials_error">અમાન્ય યુઝર આઈડી અને પાસવર્ડ</string>
+    <string name="language_type">ગુજરાતી</string>
+
+    <!-- Menu Screen -->
+    <string name="home">હોમ</string>
+    <string name="loan">લોન</string>
+    <string name="profile">પ્રોફાઇલ</string>
+    <string name="settings">સેટિંગ્સ</string>
+    <string name="about_us">અમારા વિશે</string>
+    <string name="summary">સારાંશ</string>
+    <string name="logout">લોગઆઉટ</string>
+
+    <!-- Home screen -->
+    <string name="total_fund">મંડળ ની કુલ મૂડી</string>
+    <string name="total_interest">લોનથી મળેલું વ્યાજ</string>
+    <string name="total_corpus">મંડળ નું કુલ ભંડોળ</string>
+    <string name="total_installment_paid">મારા ભરેલા હપ્તા</string>
+    <string name="total_interest_paid">ભરેલું વ્યાજ</string>
+    <string name="total_deposit">કુલ જમા રકમ</string>
+    <string name="my_total_saving">મારી કુલ બચત</string>
+    <string name="total_saving_hint">(કુલ ભંડોળ / સભ્યોની સંખ્યા (63))</string>
+    <string name="upcoming_emi_details">આગામી હપ્તાની વિગતો</string>
+    <string name="regular_emi">રેગ્યુલર હપ્તો</string>
+    <string name="loan_emi">લોનનો હપ્તો</string>
+    <string name="monthly_interest">માસિક વ્યાજ</string>
+    <string name="total_emi">કુલ હપ્તો</string>
+    <string name="pay_now">હમણાં ચૂકવો</string>
+
+    <!-- Profile screen -->
+    <string name="profile_image">પ્રોફાઇલ છબી</string>
+    <string name="edit_profile">પ્રોફાઇલ માં ફેરફાર કરો</string>
+    <string name="update_name_email">નામ અને ઇમેઇલ અપડેટ કરો</string>
+    <string name="change_password">પાસવર્ડ બદલો</string>
+    <string name="update_login_security">લૉગિન સુરક્ષા અપડેટ કરો</string>
+    <string name="manage_preferences">પસંદગીઓ વ્યવસ્થિત કરો</string>
+    <string name="logout_subtitle">તમારા ખાતામાંથી સાઇન આઉટ કરો</string>
+
+
+    <!-- Setting Screen -->
+    <string name="language">ભાષા</string>
+    <string name="theme">થીમ</string>
+    <string name="light">હળકી</string>
+    <string name="dark">ઘીંચી</string>
+
+
+    <!-- Members screen -->
+    <string name="members">સભ્યો</string>
+
+    <!-- Members List -->
+    <string name="virambhai001">પ્રજાપતિ વિરમભાઈ શંકરભાઈ</string>
+    <string name="mahesh002">પ્રજાપતિ મહેશભાઈ વિરમભાઈ</string>
+    <string name="jiyansh003">પ્રજાપતિ જિઆંસ મહેશભાઈ</string>
+    <string name="vijay004">પ્રજાપતિ વિજયભાઈ વિરમભાઈ</string>
+    <string name="aarati005">પ્રજાપતિ આરતીબેન વિજયભાઈ</string>
+    <string name="shivanshi006">પ્રજાપતિ શિવાંશી વિજયભાઈ</string>
+    <string name="vipul007">પ્રજાપતિ વિપુલભાઈ વિરમભાઈ</string>
+    <string name="priyanka008">પ્રજાપતિ પ્રિયંકાબેન વિપુલભાઈ</string>
+    <string name="aarav009">પ્રજાપતિ આરવ વિપુલભાઈ</string>
+    <string name="vishnubhai010">પ્રજાપતિ વિષ્ણુભાઈ પ્રહલાદભાઈ</string>
+    <string name="rekha011">પ્રજાપતિ રેખાબેન વિષ્ણુભાઈ</string>
+    <string name="nilesh012">પ્રજાપતિ નિલેશ વિષ્ણુભાઈ</string>
+    <string name="kadvabhai013">પ્રજાપતિ કડવાભાઈ શિવાભાઈ</string>
+    <string name="jalpesh014">પ્રજાપતિ જલ્પેશ કડવાભાઈ</string>
+    <string name="riddhi015">પ્રજાપતિ રિદ્ધિબેન કડવાભાઈ</string>
+    <string name="mitesh016">પ્રજાપતિ મિતેષ કડવાભાઈ</string>
+    <string name="prabhat017">પ્રજાપતિ પ્રભાતભાઈ હરગોવનભાઈ</string>
+    <string name="jigar018">પ્રજાપતિ જીગર પ્રભાતભાઈ</string>
+    <string name="anita019">પ્રજાપતિ અનિતાબેન પ્રભાતભાઈ</string>
+    <string name="jamnaben020">પ્રજાપતિ જમનાબેન હરગોવનભાઈ</string>
+    <string name="baldev021">પ્રજાપતિ બળદેવભાઈ હરગોવનભાઈ</string>
+    <string name="manju022">પ્રજાપતિ મંજુલાબેન બળદેવભાઈ</string>
+    <string name="piyush023">પ્રજાપતિ પિયુષ બળદેવભાઈ</string>
+    <string name="nikita024">પ્રજાપતિ નિકિતાબેન બળદેવભાઈ</string>
+    <string name="vanabhai025">પ્રજાપતિ વનાભાઈ કરશનભાઈ</string>
+    <string name="sharda026">પ્રજાપતિ શારદાબેન વનાભાઈ</string>
+    <string name="raju027">પ્રજાપતિ રાજુભાઈ વનાભાઈ</string>
+    <string name="bharat028">પ્રજાપતિ ભરતભાઈ વનાભાઈ</string>
+    <string name="kuldeep029">પ્રજાપતિ કુલદીપ ભરતભાઈ</string>
+    <string name="siddhi030">પ્રજાપતિ સિદ્ધિબેન ભરતભાઈ</string>
+    <string name="manshi031">પ્રજાપતિ માનસીબેન ભરતભાઈ</string>
+    <string name="valjibhai032">પ્રજાપતિ વાલજીભાઈ કરશનભાઈ</string>
+    <string name="vijay033">પ્રજાપતિ વિજય વાલજીભાઈ</string>
+    <string name="prinsa034">પ્રજાપતિ પ્રિન્સાબેન વિજયભાઈ</string>
+    <string name="gandabhai035">પ્રજાપતિ ગાંડાભાઈ પુંજાભાઈ</string>
+    <string name="gauriben036">પ્રજાપતિ ગૌરીબેન ગાંડાભાઈ</string>
+    <string name="jitendra037">પ્રજાપતિ જીતેન્દ્રભાઈ ગાંડાભાઈ</string>
+    <string name="suresh038">પ્રજાપતિ સુરેશભાઈ ગાંડાભાઈ</string>
+    <string name="ranjeet039">પ્રજાપતિ રણજીતભાઈ મફાભાઈ</string>
+    <string name="krupa040">પ્રજાપતિ કૃપા રણજીતભાઈ</string>
+    <string name="darshil041">પ્રજાપતિ દર્શિલ રણજીતભાઈ</string>
+    <string name="jamnaben042">પ્રજાપતિ જમનાબેન મફાભાઈ</string>
+    <string name="haresh043">પ્રજાપતિ હરેશભાઈ મફાભાઈ</string>
+    <string name="riyansh044">પ્રજાપતિ રિયાંશ હરેશભાઈ</string>
+    <string name="baldev045">પ્રજાપતિ બળદેવભાઈ પુનાભાઈ</string>
+    <string name="pravin046">પ્રજાપતિ પ્રવિણભાઈ બલદેવભાઈ</string>
+    <string name="daksh047">પ્રજાપતિ દક્ષ પ્રવિણભાઈ</string>
+    <string name="mahi048">પ્રજાપતિ માહીબેન પ્રવિણભાઈ</string>
+    <string name="bharat049">પ્રજાપતિ ભરતભાઈ બલદેવભાઈ</string>
+    <string name="aashish050">પ્રજાપતિ આશિષ ભરતભાઈ</string>
+    <string name="jinal051">પ્રજાપતિ જીનલ ભરતભાઈ</string>
+    <string name="babu052">પ્રજાપતિ બાબુભાઈ પુનાભાઈ</string>
+    <string name="mehul053">પ્રજાપતિ મેહુલકુમાર બાબુભાઈ</string>
+    <string name="aaryan054">પ્રજાપતિ આર્યન બાબુભાઈ</string>
+    <string name="keshabhai055">પ્રજાપતિ કેશાભાઈ લુંબાભાઈ</string>
+    <string name="nilesh056">પ્રજાપતિ નિલેશ કેશાભાઈ</string>
+    <string name="jayesh057">પ્રજાપતિ જયેશ કેશાભાઈ</string>
+    <string name="somabhai058">પ્રજાપતિ સોમાભાઈ લુંબાભાઈ</string>
+    <string name="anvika059">પ્રજાપતિ અન્વિકા વિજયભાઈ</string>
+    <string name="vijay060">પ્રજાપતિ વિજયભાઈ ચુનાભાઈ</string>
+    <string name="jagruti061">પ્રજાપતિ જાગૃતિબેન વિજયભાઈ</string>
+    <string name="raju062">પ્રજાપતિ રાજુભાઈ ચુનાભાઈ</string>
+    <string name="gomtiben063">પ્રજાપતિ ગોમીતીબેન ચુનાભાઈ</string>
+
+</resources>
